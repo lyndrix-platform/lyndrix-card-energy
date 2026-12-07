@@ -1,0 +1,27 @@
+{
+  "title": "Energiefluss",
+  "node": {
+    "grid": "Netz",
+    "solar": "Solar",
+    "battery": "Batterie",
+    "home": "Haus"
+  },
+  "caption": {
+    "import": "Bezug",
+    "export": "Einspeisung",
+    "charging": "Lädt",
+    "discharging": "Entlädt"
+  },
+  "gap": {
+    "unavailable": "Nicht erreichbar",
+    "missing": "Nicht gefunden",
+    "unit": "Falsche Einheit"
+  },
+  "level": "{{percent}} %",
+  "aria": {
+    "node": "{{node}}: {{value}}",
+    "open": "{{node}}: Details anzeigen"
+  },
+  "stale": "Nicht live",
+  "stale_hint": "Keine Live-Verbindung. Die Werte sind die zuletzt bekannten."
+}

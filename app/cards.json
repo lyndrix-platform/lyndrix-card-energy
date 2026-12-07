@@ -1,0 +1,62 @@
+{
+  "cards": {
+    "energy-flow": {
+      "title": "Energy flow",
+      "description": "Where power flows right now: grid, solar, battery and home, with the direction and size of each flow. Display only.",
+      "attributes": ["unit_of_measurement", "device_class"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "grid": {
+            "type": "string",
+            "x-entity": {"domains": ["sensor"]},
+            "description": "Grid power sensor. Positive = drawing from the grid, negative = feeding in."
+          },
+          "solar": {
+            "type": "string",
+            "x-entity": {"domains": ["sensor"]},
+            "description": "Solar production power sensor (zero or positive)."
+          },
+          "battery": {
+            "type": "string",
+            "x-entity": {"domains": ["sensor"]},
+            "description": "Battery power sensor. Positive = discharging, negative = charging."
+          },
+          "battery_level": {
+            "type": "string",
+            "x-entity": {"domains": ["sensor"]},
+            "description": "Battery charge level in percent; shown inside the battery node."
+          },
+          "home": {
+            "type": "string",
+            "x-entity": {"domains": ["sensor"]},
+            "description": "Home consumption power sensor. Left out, it is computed from the other sensors."
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "invert_grid": {
+            "type": "boolean",
+            "default": false,
+            "description": "The grid meter counts the other way: positive = feeding in."
+          },
+          "invert_battery": {
+            "type": "boolean",
+            "default": false,
+            "description": "The battery meter counts the other way: positive = charging."
+          },
+          "max_power": {
+            "type": "integer",
+            "minimum": 100,
+            "maximum": 1000000,
+            "default": 5000,
+            "description": "Power in watts at which a line is drawn at full width."
+          }
+        },
+        "required": ["grid"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

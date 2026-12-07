@@ -1,0 +1,6 @@
+pytest
+pytest-asyncio
+ruff
+black
+# Only for the stand-in of core.api when no core checkout is on the path.
+pydantic>=2

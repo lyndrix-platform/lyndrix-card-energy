@@ -1,0 +1,27 @@
+# Tool configuration only - the plugin is not a Python package.
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["vendor", "node_modules"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF", "S"]
+ignore = [
+    "RUF001",  # German texts contain typographic characters on purpose
+    "RUF002",
+    "RUF003",
+    "S101",    # tests are asserts
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S603", "S607"]  # tests run node and git from PATH
+
+[tool.black]
+line-length = 120
+target-version = ["py311"]
+extend-exclude = "vendor|node_modules"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
