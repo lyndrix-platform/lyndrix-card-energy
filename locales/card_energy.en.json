@@ -1,0 +1,27 @@
+{
+  "title": "Energy flow",
+  "node": {
+    "grid": "Grid",
+    "solar": "Solar",
+    "battery": "Battery",
+    "home": "Home"
+  },
+  "caption": {
+    "import": "Drawing",
+    "export": "Feeding in",
+    "charging": "Charging",
+    "discharging": "Discharging"
+  },
+  "gap": {
+    "unavailable": "Unavailable",
+    "missing": "Not found",
+    "unit": "Wrong unit"
+  },
+  "level": "{{percent}} %",
+  "aria": {
+    "node": "{{node}}: {{value}}",
+    "open": "{{node}}: show details"
+  },
+  "stale": "Not live",
+  "stale_hint": "No live connection. The values shown are the last known ones."
+}
