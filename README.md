@@ -78,10 +78,13 @@ das an oder lösche `dev/`.
 ## Stand und Grenzen
 
 - **Geprüft:** Tests gegen die Hilfen des Hosts (`EDASH_HOST_PATH`) auf einem nachgebauten Eventbus, Tests der
-  Komponente und des gebauten Bundles in Node, und ein Blick im echten Chromium auf der Vorschau des Hosts.
-- **Nicht geprüft:** der Lauf in einem echten Lyndrix-Core (Installation per Tag, Einhängen von `app/ui/static`,
-  Katalog der Texte, Anmeldung bei einem aktiven Host) und mit einer veröffentlichten Browser-Oberfläche des Hosts,
-  die Paket-Bundles lädt.
+  Komponente und des gebauten Bundles in Node, ein Blick im echten Chromium auf der Vorschau des Hosts – und der Lauf
+  in einem echten Lyndrix-Core 1.13 mit Extended Dashboards 0.3.0, mit einer und mit zwei Instanzen: Anmeldung beim
+  Host, Dashboard mit der Karte, Stream nur mit den Entities der Karte, Abschalten und Wiederkommen, Neustart des
+  Cores, Auslieferung von Bundle und Texten.
+- **Nicht geprüft:** die Anzeige in der veröffentlichten Oberfläche. Extended Dashboards 0.3.0 zeigt noch die
+  Wandansicht und lädt keine Paket-Bundles; **sichtbar wird die Karte erst mit der neuen Dashboard-Oberfläche des
+  Hosts.** Bis dahin kann das Paket installiert sein, Dashboards mit der Karte sind gültig, zu sehen ist sie nicht.
 
 ## Lizenz
 
