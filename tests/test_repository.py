@@ -104,7 +104,12 @@ def _text_files():
     tracked = subprocess.run(
         ["git", "ls-files"], cwd=REPO_ROOT, capture_output=True, text=True, check=False
     ).stdout.splitlines()
-    skip = {"package-lock.json", "LICENSE", "app/ui/static/ui_bundle.js"}
+    skip = {
+        "package-lock.json",
+        "LICENSE",
+        "app/ui/static/ui_bundle.js",
+        "tests/test_repository.py",
+    }  # the last holds the patterns
     return [REPO_ROOT / f for f in tracked if f not in skip and (REPO_ROOT / f).is_file()]
 
 
